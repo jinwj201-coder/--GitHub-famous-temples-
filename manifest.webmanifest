@@ -1,0 +1,20 @@
+{
+  "name": "전국 유명 사찰 108선 — 사찰 도장 깨기",
+  "short_name": "사찰 108선",
+  "description": "전국 7개 권역 실제 사찰 108곳 · 특색·국보·보물·동선 맛집·우리집 거리·예상 소요시간·추천 계절·도장 깨기",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FAF5EE",
+  "theme_color": "#C84B31",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
